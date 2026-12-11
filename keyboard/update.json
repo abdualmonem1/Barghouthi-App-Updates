@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "releaseNotes": "إضافة نظام التحديث الذاتي لكيـبورد البرغوثي دون فتح المتصفح.",
-  "downloadUrl": "https://github.com/abdualmonem1/Barghouthi-App-Updates/releases/download/keyboard-v1/keyboard.apk",
+  "versionCode": 9,
+  "versionName": "1.8",
+  "releaseNotes": "👑 تحديث كيبورد البرغوثي V1.8\n\nيسرّنا تقديم تحديث جديد لتجربة كتابة أكثر راحة وتميزًا.\n\n✦ إصلاح تداخل زر المسافة مع زر Home.\n✦ تحسين التوافق مع أجهزة HONOR.\n✦ تحسين توافق الكيبورد مع أنظمة التنقل المختلفة.\n\nحدّث الآن واستمتع بتجربة كتابة أكثر راحة.\n\nكيبورد البرغوثي — فخامة الكتابة بين أصابعك.",
+  "downloadUrl": "https://github.com/abdualmonem1/Barghouthi-App-Updates/releases/download/keyboard-v1.8/keyboard.apk",
   "fileSizeBytes": 0,
-  "sha256": "ca8cb48ccd6cf166d586b14c08bd36e89155bff442aafc78c5aa93ece9b87d7c"
+  "sha256": "NEW_SHA256"
 }

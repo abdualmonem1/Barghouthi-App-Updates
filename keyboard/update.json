@@ -1,8 +1,10 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "releaseNotes": "👑 تحديث كيبورد البرغوثي V1.8\n\nيسرّنا تقديم تحديث جديد لتجربة كتابة أكثر راحة وتميزًا.\n\n✦ إصلاح تداخل زر المسافة مع زر Home.\n✦ تحسين التوافق مع أجهزة HONOR.\n✦ تحسين توافق الكيبورد مع أنظمة التنقل المختلفة.\n\nحدّث الآن واستمتع بتجربة كتابة أكثر راحة.\n\nكيبورد البرغوثي — فخامة الكتابة بين أصابعك.",
-  "downloadUrl": "https://github.com/abdualmonem1/Barghouthi-App-Updates/releases/download/keyboard-v1.8/keyboard.apk",
+  "versionCode": 10,
+  "versionName": "1.9",
+  "releaseNotes": "👑 تحديث كيبورد البرغوثي Royal VIP V1.9\n\n✦ تصميم ملكي فاخر للإعدادات.\n✦ تحسين سرعة الكتابة والاستجابة.\n✦ تحسين الحافظة والحروف والأرقام الثانوية.\n✦ تطوير مفاتيح التفعيل والإيقاف.\n✦ دعم العربية والإنجليزية.\n✦ تطوير التحديث التلقائي.\n✦ تحسين الاستقرار والأداء.\n\nكيبورد البرغوثي — فخامة الكتابة بين أصابعك.",
+  "releaseNotesAr": "👑 تحديث كيبورد البرغوثي Royal VIP V1.9\n\n✦ تصميم ملكي فاخر للإعدادات.\n✦ تحسين سرعة الكتابة والاستجابة.\n✦ تحسين الحافظة والحروف والأرقام الثانوية.\n✦ تطوير مفاتيح التفعيل والإيقاف.\n✦ دعم العربية والإنجليزية.\n✦ تطوير التحديث التلقائي.\n✦ تحسين الاستقرار والأداء.\n\nكيبورد البرغوثي — فخامة الكتابة بين أصابعك.",
+  "releaseNotesEn": "👑 Barghouthi Keyboard Royal VIP V1.9\n\n✦ Premium Royal VIP settings design.\n✦ Faster typing and responsiveness.\n✦ Improved clipboard and secondary characters.\n✦ Redesigned toggle switches.\n✦ Enhanced Arabic and English support.\n✦ Improved automatic updates.\n✦ Enhanced stability and performance.\n\nBarghouthi Keyboard — Luxury at your fingertips.",
+  "downloadUrl": "https://github.com/abdualmonem1/Barghouthi-App-Updates/releases/download/keyboard-v1.9/Barghouthi-Keyboard-v1.9.apk",
   "fileSizeBytes": 0,
-  "sha256": "4961baeb3b55c615a939ceda85cc4c66fc7dd5fac4f91a74a6882376f8f07420"
+  "sha256": "d70f093d4bdec76c9530a8cb93297b437370e4178fa4d4ce65c6fc7524d5ee1e"
 }
